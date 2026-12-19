@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --color-obsidian: #050811;
+  --color-navy-deep: #090F1E;
+  --color-navy-surface: #0E162B;
+  --color-navy-elevated: #141E38;
+  --color-gold: #D4AF37;
+  --color-gold-light: #E8CA68;
+  --color-gold-muted: #9E822B;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #050811;
+    color: #F5F7FA;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, .font-editorial {
+    text-wrap: balance;
+  }
+}
+
+/* Luxury architectural surface utilities */
+.glass-panel {
+  background: linear-gradient(155deg, rgba(16, 25, 48, 0.78) 0%, rgba(8, 12, 24, 0.88) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-gold {
+  background: linear-gradient(155deg, rgba(18, 28, 52, 0.82) 0%, rgba(9, 14, 28, 0.92) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.24);
+}
+
+.gold-hairline {
+  border-color: rgba(212, 175, 55, 0.22);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural grid backdrop */
+.studio-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
